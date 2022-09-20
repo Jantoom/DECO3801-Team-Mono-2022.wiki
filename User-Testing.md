@@ -18,7 +18,8 @@ User testing templates and results
 
 |Task|Success/Fail|Benchmark Time (average)|User Time|
 |----|------------|------------------------|---------|
-|Move the character to the other corner of the map| | | |
+|Move the character to the other corner of the map| |27| |
+|Kill the other player by placing a bomb| |7| |
 | | | | |
 
 **Post-test interview question guide:**
